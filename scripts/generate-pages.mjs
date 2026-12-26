@@ -1,10 +1,10 @@
 /*
  * Aangan Realty — static property page generator.
  *
- * Usage:  node scripts/generate-pages.mjs
+ * Usage:  node scripts/generate-pages.mjs   (or: npm run build)
  *
- * Reads the sample listings from js/properties-data.js and writes one static
- * HTML page per property into the project root (property-<id>.html).
+ * Reads the sample listings from public/js/properties-data.js and writes one
+ * static HTML page per property into public/ (property-<id>.html).
  * No dependencies. Re-run this after editing the data file or the template.
  */
 import fs from "node:fs";
@@ -15,7 +15,8 @@ import { fileURLToPath } from "node:url";
 const require = createRequire(import.meta.url);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
-const data = require(path.join(ROOT, "js", "properties-data.js"));
+const PUBLIC = path.join(ROOT, "public");
+const data = require(path.join(PUBLIC, "js", "properties-data.js"));
 
 /* --------------------------------------------------------------------------
  * Helpers
@@ -36,7 +37,7 @@ function firstName(agent) {
 
 /** Read intrinsic image dimensions from a JPEG or WebP file. */
 function imageSize(relativePath) {
-  const buffer = fs.readFileSync(path.join(ROOT, relativePath));
+  const buffer = fs.readFileSync(path.join(PUBLIC, relativePath));
   if (buffer[0] === 0x89 && buffer[1] === 0x50) {
     return { width: buffer.readUInt32BE(16), height: buffer.readUInt32BE(20) };
   }
@@ -485,8 +486,8 @@ ${siteFooter()}
 let written = 0;
 for (const property of data.properties) {
   const fileName = `property-${property.id}.html`;
-  fs.writeFileSync(path.join(ROOT, fileName), renderPage(property), "utf8");
+  fs.writeFileSync(path.join(PUBLIC, fileName), renderPage(property), "utf8");
   console.log(`wrote ${fileName}`);
   written += 1;
 }
-console.log(`Done: ${written} property pages generated from js/properties-data.js.`);
+console.log(`Done: ${written} property pages generated from public/js/properties-data.js into public/.`);

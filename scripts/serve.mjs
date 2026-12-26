@@ -6,7 +6,7 @@
  *   PORT=8080 npm run dev       -> custom port
  *   node scripts/serve.mjs 8080 -> custom port as an argument
  *
- * Serves the project root as static files. No caching, so a refresh always
+ * Serves the public/ folder as static files. No caching, so a refresh always
  * shows your latest edits. Not intended for production use.
  */
 import http from "node:http";
@@ -15,7 +15,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(__dirname, "..");
+const ROOT = path.resolve(__dirname, "..", "public");
 const argPort = process.argv.slice(2).find((arg) => /^\d+$/.test(arg));
 const PORT = Number(process.env.PORT || argPort || 4173);
 const HOST = process.env.HOST || "127.0.0.1";
