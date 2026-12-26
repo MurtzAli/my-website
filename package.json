@@ -1,0 +1,14 @@
+{
+  "name": "aangan-realty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static lead-generation website for Aangan Realty, a fictional boutique property agency in Lahore.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/generate-pages.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

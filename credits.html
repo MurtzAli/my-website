@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits, privacy and fine print | Aangan Realty</title>
+  <meta name="description" content="Demo notice, privacy note, photography credits, typeface licences and map attribution for the Aangan Realty demonstration website.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#123D32">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/rozha-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Aangan Realty home">
+        <svg class="brand__mark" viewBox="0 0 34 42" aria-hidden="true" focusable="false">
+          <path d="M3 40V18.5C3 9 8.2 3.2 17 1c8.8 2.2 14 8 14 17.5V40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M10 40V20.5c0-4.6 2.8-7.7 7-9.4 4.2 1.7 7 4.8 7 9.4V40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.5"/>
+          <circle class="brand__dot" cx="17" cy="25" r="2.3"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Aangan</span>
+          <span class="brand__sub">Realty <span class="brand__urdu urdu" lang="ur" dir="rtl">آنگن</span></span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-nav-toggle>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="properties.html">Properties</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--forest site-nav__cta" href="contact.html?interest=valuation#enquiry">Book a valuation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="credits-hero" aria-labelledby="credits-title">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumbs__sep" aria-hidden="true"></span>
+          <span aria-current="page">Credits &amp; privacy</span>
+        </nav>
+        <h1 id="credits-title">Credits, privacy and fine print.</h1>
+        <p>Who made what, which details are fictional, how photographs are licensed, and what this website does with your information.</p>
+      </div>
+    </section>
+
+    <section class="credits-body" aria-label="Credits and notices">
+      <div class="container credits-layout">
+        <nav class="credits-toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ul>
+            <li><a href="#demo">Demo notice</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+            <li><a href="#photography">Photography</a></li>
+            <li><a href="#typefaces">Typefaces</a></li>
+            <li><a href="#map">Map data</a></li>
+            <li><a href="#build">How this site is built</a></li>
+          </ul>
+        </nav>
+
+        <div class="credits-main">
+          <section class="credits-section" id="demo">
+            <h2>Demo notice</h2>
+            <p><strong>Aangan Realty is a fictional property agency.</strong> The agency, its people, its office, its phone numbers and email addresses, its statistics, its client story and all eight property listings are sample content created for this website demonstration. They are placeholders, not offers, valuations or statements of fact.</p>
+            <p>No property is actually for sale or rent and no enquiry is being sent to a real agency. The phone numbers use example ranges and the <code>@aanganrealty.pk</code> mailboxes are not monitored.</p>
+            <div class="credits-callout">
+              <strong>Forms are in demo mode.</strong>
+              Until a form endpoint is connected, the enquiry and valuation forms check your entries, show a success panel and send nothing. Connect an endpoint in <code>js/main.js</code> before using the site to collect real leads.
+            </div>
+          </section>
+
+          <section class="credits-section" id="privacy">
+            <h2>Privacy</h2>
+            <p>This is a static website. It sets no cookies, runs no analytics and loads no third-party scripts. Fonts and property photographs are served from this site, so reading a page does not share your details with an advertising or analytics network.</p>
+            <h3>If you send a message</h3>
+            <p>The enquiry and valuation forms ask for your name, phone number, an optional email address and your message, plus the property reference and area where relevant. Those details are used only to answer your enquiry and prepare a valuation. They are not sold or shared for marketing.</p>
+            <p>In demo mode, nothing is stored or sent. Once an endpoint is connected, submissions go directly to that form provider, whose own privacy terms apply. Contact us to ask for a copy of your message or to have it deleted.</p>
+            <h3>Map embed</h3>
+            <p>The contact page includes a map from OpenStreetMap. Loading that map tells the OpenStreetMap Foundation your IP address and basic browser information. If you would rather not load it, the office address is written beside the map and the embed is lazy-loaded.</p>
+          </section>
+
+          <section class="credits-section" id="photography">
+            <h2>Photography</h2>
+            <p>Photographs are used as illustrative imagery for fictional listings and do not show the properties described. The images have been cropped, resized and converted to WebP or JPEG for the web.</p>
+            <h3>Unsplash</h3>
+            <p>Property interiors, exteriors, the hero courtyard and the social sharing image: <strong>Unsplash</strong>, <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">unsplash.com</a>, used under the <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash License</a>. The licence permits free use without attribution; we credit Unsplash as a courtesy.</p>
+            <details class="credit-details">
+              <summary>Unsplash source photos used on this site (33)</summary>
+              <div class="credit-details__ids">
+              <a href="https://images.unsplash.com/photo-1600607688960-e095ff83135c" target="_blank" rel="noopener noreferrer">hero-courtyard</a>
+              <a href="https://images.unsplash.com/photo-1580587771525-78b9dba3b914" target="_blank" rel="noopener noreferrer">p-askari-01</a>
+              <a href="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" target="_blank" rel="noopener noreferrer">p-askari-02</a>
+              <a href="https://images.unsplash.com/photo-1620626011761-996317b8d101" target="_blank" rel="noopener noreferrer">p-askari-03</a>
+              <a href="https://images.unsplash.com/photo-1617104678098-de229db51175" target="_blank" rel="noopener noreferrer">p-askari-04</a>
+              <a href="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde" target="_blank" rel="noopener noreferrer">p-brick-01</a>
+              <a href="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6" target="_blank" rel="noopener noreferrer">p-brick-02</a>
+              <a href="https://images.unsplash.com/photo-1556909212-d5b604d0c90d" target="_blank" rel="noopener noreferrer">p-brick-03</a>
+              <a href="https://images.unsplash.com/photo-1615874959474-d609969a20ed" target="_blank" rel="noopener noreferrer">p-brick-04</a>
+              <a href="https://images.unsplash.com/photo-1617806118233-18e1de247200" target="_blank" rel="noopener noreferrer">p-cantt-01</a>
+              <a href="https://images.unsplash.com/photo-1616593969747-4797dc75033e" target="_blank" rel="noopener noreferrer">p-cantt-02</a>
+              <a href="https://images.unsplash.com/photo-1584622781564-1d987f7333c1" target="_blank" rel="noopener noreferrer">p-cantt-03</a>
+              <a href="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2" target="_blank" rel="noopener noreferrer">p-cantt-04</a>
+              <a href="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9" target="_blank" rel="noopener noreferrer">p-courtyard-01</a>
+              <a href="https://images.unsplash.com/photo-1600566753151-384129cf4e3e" target="_blank" rel="noopener noreferrer">p-courtyard-02</a>
+              <a href="https://images.unsplash.com/photo-1507089947368-19c1da9775ae" target="_blank" rel="noopener noreferrer">p-courtyard-03</a>
+              <a href="https://images.unsplash.com/photo-1616594039964-ae9021a400a0" target="_blank" rel="noopener noreferrer">p-courtyard-04</a>
+              <a href="https://images.unsplash.com/photo-1512917774080-9991f1c4c750" target="_blank" rel="noopener noreferrer">p-garden-01</a>
+              <a href="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" target="_blank" rel="noopener noreferrer">p-garden-02</a>
+              <a href="https://images.unsplash.com/photo-1565538810643-b5bdb714032a" target="_blank" rel="noopener noreferrer">p-garden-03</a>
+              <a href="https://images.unsplash.com/photo-1600607687644-c7171b42498f" target="_blank" rel="noopener noreferrer">p-garden-04</a>
+              <a href="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0" target="_blank" rel="noopener noreferrer">p-gulberg-01</a>
+              <a href="https://images.unsplash.com/photo-1600566753051-f0b89df2dd90" target="_blank" rel="noopener noreferrer">p-gulberg-02</a>
+              <a href="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1" target="_blank" rel="noopener noreferrer">p-gulberg-03</a>
+              <a href="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14" target="_blank" rel="noopener noreferrer">p-gulberg-04</a>
+              <a href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" target="_blank" rel="noopener noreferrer">p-tree-01</a>
+              <a href="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace" target="_blank" rel="noopener noreferrer">p-tree-02</a>
+              <a href="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d" target="_blank" rel="noopener noreferrer">p-tree-03</a>
+              <a href="https://images.unsplash.com/photo-1584622650111-993a426fbf0a" target="_blank" rel="noopener noreferrer">p-tree-04</a>
+              <a href="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3" target="_blank" rel="noopener noreferrer">p-wapda-01</a>
+              <a href="https://images.unsplash.com/photo-1560185127-6ed189bf02f4" target="_blank" rel="noopener noreferrer">p-wapda-02</a>
+              <a href="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4" target="_blank" rel="noopener noreferrer">p-wapda-03</a>
+              <a href="https://images.unsplash.com/photo-1586023492125-27b2c045efd7" target="_blank" rel="noopener noreferrer">p-wapda-04</a>
+              </div>
+            </details>
+            <h3>Wikimedia Commons</h3>
+            <ul class="credit-list">
+              <li>
+                <span>
+                  <span class="credit-list__title">Colors of Badshahi Mosque Lahore</span>
+                  <span class="credit-list__meta">Mueezbeyg, via <a href="https://commons.wikimedia.org/w/index.php?curid=51249092" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>. Shown on the About page.</span>
+                </span>
+                <span class="credit-list__license"><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span>
+              </li>
+              <li>
+                <span>
+                  <span class="credit-list__title">Nau Nihal Singh Haveli, Lahore</span>
+                  <span class="credit-list__meta">Muhammad Imran Saeed, via <a href="https://commons.wikimedia.org/w/index.php?curid=76004513" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>. Shown on the home page.</span>
+                </span>
+                <span class="credit-list__license"><a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></span>
+              </li>
+            </ul>
+            <p class="credits-footnote">Both photographs are cropped for layout; no other changes were made to the images themselves.</p>
+          </section>
+
+          <section class="credits-section" id="typefaces">
+            <h2>Typefaces</h2>
+            <p>All three typefaces are self-hosted from the files in <code>assets/fonts</code> and used under the SIL Open Font License 1.1.</p>
+            <ul class="credit-list">
+              <li>
+                <span>
+                  <span class="credit-list__title">Rozha One</span>
+                  <span class="credit-list__meta">Indian Type Foundry. Display headings.</span>
+                </span>
+                <span class="credit-list__license"><a href="https://openfontlicense.org" target="_blank" rel="noopener noreferrer">SIL OFL 1.1</a></span>
+              </li>
+              <li>
+                <span>
+                  <span class="credit-list__title">Commissioner</span>
+                  <span class="credit-list__meta">Kostiantyn Veklich. Body copy, labels and forms.</span>
+                </span>
+                <span class="credit-list__license"><a href="https://openfontlicense.org" target="_blank" rel="noopener noreferrer">SIL OFL 1.1</a></span>
+              </li>
+              <li>
+                <span>
+                  <span class="credit-list__title">Gulzar</span>
+                  <span class="credit-list__meta">Borna Izadpanah. Urdu accents: آنگن, لاہور, شکریہ, خوش آمدید.</span>
+                </span>
+                <span class="credit-list__license"><a href="https://openfontlicense.org" target="_blank" rel="noopener noreferrer">SIL OFL 1.1</a></span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="credits-section" id="map">
+            <h2>Map data</h2>
+            <p>The locator map on the contact page is embedded from OpenStreetMap. Map data and tiles are © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> and available under the Open Database License.</p>
+          </section>
+
+          <section class="credits-section" id="build">
+            <h2>How this site is built</h2>
+            <p>Hand-written HTML, CSS and vanilla JavaScript with no framework, no analytics and no cookies. The eight property detail pages are generated as static HTML by a small dependency-free Node script, <code>scripts/generate-pages.mjs</code>, from the listing data in <code>js/properties-data.js</code>.</p>
+            <p>Questions, corrections or takedown requests about this demonstration can go to <a href="mailto:hello@aanganrealty.pk">hello@aanganrealty.pk</a>.</p>
+            <p class="credits-footnote"><a href="contact.html#enquiry">Back to contact</a> or <a href="index.html">return to the home page</a>.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__top">
+      <div class="site-footer__brand">
+        <a class="brand" href="index.html" aria-label="Aangan Realty home">
+          <svg class="brand__mark" viewBox="0 0 34 42" aria-hidden="true" focusable="false">
+            <path d="M3 40V18.5C3 9 8.2 3.2 17 1c8.8 2.2 14 8 14 17.5V40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M10 40V20.5c0-4.6 2.8-7.7 7-9.4 4.2 1.7 7 4.8 7 9.4V40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.5"/>
+            <circle class="brand__dot" cx="17" cy="25" r="2.3"/>
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name">Aangan</span>
+            <span class="brand__sub">Realty <span class="brand__urdu urdu" lang="ur" dir="rtl">آنگن</span></span>
+          </span>
+        </a>
+        <p class="footer__tagline">Rooted in Lahore. Moving you forward.</p>
+        <p class="footer__note">A boutique property agency for buying, selling, renting and valuing homes across Lahore.</p>
+      </div>
+      <div class="footer__col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="properties.html">Homes for sale</a></li>
+          <li><a href="properties.html?purpose=rent">Homes to rent</a></li>
+          <li><a href="about.html">About the agency</a></li>
+          <li><a href="contact.html">Contact &amp; visits</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Areas we know</h2>
+        <ul>
+          <li><a href="properties.html?area=dha-cantt">DHA &amp; Cantt</a></li>
+          <li><a href="properties.html?area=bahria-askari">Bahria &amp; Askari</a></li>
+          <li><a href="properties.html?area=gulberg-model-town">Gulberg &amp; Model Town</a></li>
+          <li><a href="properties.html?area=johar-wapda">Johar Town &amp; Wapda Town</a></li>
+        </ul>
+      </div>
+      <div class="footer__col footer__address">
+        <h2>Visit the office</h2>
+        <p>12-C MM Alam Road, Gulberg III, Lahore</p>
+        <p class="footer__muted">Monday to Saturday, 10am–7pm</p>
+        <p><a href="tel:+92425550148">+92 42 555 0148</a></p>
+        <p><a href="mailto:hello@aanganrealty.pk">hello@aanganrealty.pk</a></p>
+      </div>
+      <span class="footer__ghost" aria-hidden="true">Aangan</span>
+    </div>
+    <div class="container">
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Aangan Realty. A fictional agency created for this website demonstration.</p>
+        <div class="footer__legal">
+          <a href="credits.html">Photography &amp; credits</a>
+          <a href="credits.html#privacy">Privacy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
